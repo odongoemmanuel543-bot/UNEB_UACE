@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="helpdesk.html">Help Desk</a></li>
+            <li><a href="malpractice.html">Malpractice Reporting</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<h2>Candidate/Parent Enquiry Form</h2>
+
+<form action="#" method="post">
+
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Telephone:</label><br>
+    <input type="tel" name="phone" required><br><br>
+
+    <label>UACE Index Number:</label><br>
+
+    <!-- Pattern: UACE followed by 6 digits e.g. UACE123456 -->
+    <input type="text"
+           name="indexno"
+           pattern="UACE[0-9]{6}"
+           required><br><br>
+
+    <label>District:</label><br>
+    <select required>
+        <option value="">Select District</option>
+        <option>Kampala</option>
+        <option>Wakiso</option>
+        <option>Mukono</option>
+        <option>Jinja</option>
+        <option>Mbarara</option>
+    </select><br><br>
+
+    <label>Type of Person:</label><br>
+
+    <input type="radio" name="person" value="Candidate" required>
+    Candidate
+
+    <input type="radio" name="person" value="Parent">
+    Parent
+
+    <input type="radio" name="person" value="School">
+    School
+
+    <br><br>
+
+    <label>Enquiry Topic:</label><br>
+
+    <input type="checkbox" name="topic"> Timetable<br>
+    <input type="checkbox" name="topic"> Results<br>
+    <input type="checkbox" name="topic"> Registration<br>
+    <input type="checkbox" name="topic"> Malpractice<br>
+
+    <br>
+
+    <label>Message:</label><br>
+
+    <textarea rows="5" cols="40" required></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<br>
+
+<button onclick="window.open('https://uneb.ac.ug','_blank')">
+    UNEB SITE
+</button>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 UNEB Candidate Support Portal</p>
+</footer>
+
+</body>
+</html>
