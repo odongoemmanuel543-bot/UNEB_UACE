@@ -17,7 +17,9 @@ header {
     border-bottom: 5px solid yellow;
     z-index: 100;
 }
-
+header h1{
+    color: #e6f2ff;
+}
 nav ul {
     list-style-type: none;
     display: flex;
